@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Govardhan Porwal Event Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      background: #f7f8fa;
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+    .hero {
+      background: linear-gradient(120deg, #ffb703 60%, #219ebc 100%);
+      color: #fff;
+      padding: 48px 0 32px 0;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.3rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+    }
+    .hero p {
+      font-size: 1.15rem;
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+    .hero .btn-primary {
+      background: #023047;
+      border: none;
+      font-weight: 700;
+      padding: 12px 32px;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      box-shadow: 0 2px 8px rgba(2,48,71,0.08);
+    }
+    .services-section {
+      background: #fff;
+      padding: 36px 0;
+    }
+    .services-title {
+      text-align: center;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #023047;
+      margin-bottom: 18px;
+      letter-spacing: 0.5px;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-top: 18px;
+    }
+    .service-card {
+      background: linear-gradient(120deg, #e0eafc 60%, #fff 100%);
+      border-radius: 18px;
+      box-shadow: 0 2px 12px rgba(2,48,71,0.07);
+      padding: 24px 18px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      min-height: 220px;
+      border: 1px solid #e3e3e3;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+    .service-card:hover {
+      box-shadow: 0 8px 32px rgba(255,183,3,0.13);
+      transform: translateY(-4px) scale(1.03);
+      border-color: #219ebc;
+    }
+    .service-card h5 {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #219ebc;
+      margin-bottom: 10px;
+    }
+    .service-card ul {
+      padding-left: 18px;
+      margin-bottom: 0;
+    }
+    .service-card li {
+      font-size: 1rem;
+      margin-bottom: 6px;
+      color: #333;
+    }
+    .footer {
+      background: #023047;
+      color: #fff;
+      text-align: center;
+      padding: 18px 0 8px 0;
+      font-size: 1rem;
+      margin-top: 32px;
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.3rem; }
+      .services-title { font-size: 1.1rem; }
+      .service-card { padding: 14px 8px; min-height: 120px; }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>Govardhan Porwal Event Services</h1>
+    <p>Complete event solutions: catering, tent, lighting, decoration, travel, pan India service, anchor, band, DJ, chef, and more. Beautifully arranged for every occasion.</p>
+    <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+  </section>
+  <section class="services-section">
+    <div class="container">
+      <div class="services-title">Our Services</div>
+      <div class="services-grid">
+        <div class="service-card">
+          <h5>🍽️ Catering, Chef & Cook</h5>
+          <ul>
+            <li>Veg, Chinese, fruits, sweets</li>
+            <li>Live counters (chaat, dosa, Chinese, etc.)</li>
+            <li>Expert chefs & cooks</li>
+            <li>Fresh fruit platters</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h5>⛺ Tent Arrangement & Lighting</h5>
+          <ul>
+            <li>Designer tents & pandals</li>
+            <li>Stage, seating & dining setup</li>
+            <li>LED, fairy, and decorative lighting</li>
+            <li>Sound system & power backup</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h5>🎉 Decoration, Band, DJ & Anchor</h5>
+          <ul>
+            <li>Floral & fabric themes</li>
+            <li>Photo booth & selfie points</li>
+            <li>Live band & DJ music</li>
+            <li>Professional anchor/emcee</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h5>🛒 Vegetables, Fruits & Grocery Supply</h5>
+          <ul>
+            <li>Bulk supply of vegetables & fruits</li>
+            <li>Grocery items (atta, rice, oil, etc.)</li>
+            <li>Fresh flowers for decoration</li>
+            <li>On-time delivery at best prices</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h5>🚌 Tours & Travel Arrangement</h5>
+          <ul>
+            <li>Bus and car booking</li>
+            <li>Hotel arrangement</li>
+            <li>Local sightseeing tours</li>
+            <li>Airport/railway transfers</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h5>🌏 Pan India Service</h5>
+          <ul>
+            <li>Weddings & events anywhere in India</li>
+            <li>Pan India logistics & support</li>
+            <li>Experienced team for outstation events</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="services-section">
+    <div class="container text-center">
+      <div class="services-title">Contact & Enquiry</div>
+      <form name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="max-width:400px;margin:0 auto;">
+        <input type="hidden" name="form-name" value="enquiry">
+        <p style="display:none">
+          <label>Don’t fill this out if you’re human: <input name="bot-field"></label>
+        </p>
+        <input class="form-control mb-2" name="Name" placeholder="Your name" required>
+        <input class="form-control mb-2" name="Phone" placeholder="Phone number" required>
+        <input class="form-control mb-2" name="Event" placeholder="Event type (Wedding, Party...)" required>
+        <textarea class="form-control mb-2" name="Message" rows="3" placeholder="Tell us date, venue, guests..."></textarea>
+        <button type="submit" class="btn btn-primary w-100">Send Enquiry</button>
+      </form>
+      <div class="mt-3" style="font-size:1.05rem;">Or call/WhatsApp: <b>+91-6263868854</b></div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div>© <span id="year"></span> Govardhan Porwal Event Services. All rights reserved.</div>
+    <div style="font-size:0.95rem;">Beautifully arranged events, pan India service.</div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
